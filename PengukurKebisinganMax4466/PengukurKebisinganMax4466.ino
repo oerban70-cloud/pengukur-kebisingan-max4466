@@ -1,3 +1,8 @@
+/*
+ * Video YouTube (Short): https://www.youtube.com/shorts/9XCiS1DQU9M
+ * Channel: Sagalana — https://www.youtube.com/@sagalana8347
+ */
+
 // ============================================================
 //  Pengukur Kebisingan Ruangan — ESP32 + MAX4466 + LCD I2C
 //  ------------------------------------------------------------
